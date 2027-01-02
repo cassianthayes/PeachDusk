@@ -1,5 +1,6 @@
 # PeachDusk
-
+| Purpose | Code |
+| --- | --- |
 | Background | `#17181B` |
 | Surface | `#1E1F23` |
 | Accent | `#F4A27B` |
@@ -8,6 +9,8 @@
 | Positive | `#58AD9F` |
 | Negative | `#E06C65` |
 
+| File | Purpose |
+| --- | --- |
 | `PeachDusk.png` | 4K wallpaper |
 | `configs/PeachDusk.txt` | Codex theme value |
 | `configs/PeachDusk.zip` | Helium theme extension |
